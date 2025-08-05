@@ -31,7 +31,7 @@ mod events;
 
 use instructions::*;
 
-declare_id!("ARmiAGe6oAEq5BKguHydD3zt2n5PkV2Q5PLA1McuMkJT");
+declare_id!("9i89c7fEeBsM9win48otDuZ3XFngv8NJKm7brhbvQ6pL");
 
 #[program]
 pub mod on_chain_vault {

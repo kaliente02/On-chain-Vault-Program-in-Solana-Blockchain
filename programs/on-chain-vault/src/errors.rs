@@ -2,10 +2,12 @@ use anchor_lang::prelude::*;
 
 #[error_code]
 pub enum VaultError {
-    #[msg("Vault is locked")]
+    #[msg("The vault is locked.")]
     VaultLocked,
-    #[msg("Overflow")]
-    Overflow,
-    #[msg("Insufficient balance")]
+
+    #[msg("Insufficient balance in vault.")]
     InsufficientBalance,
+
+    #[msg("Bump not found for PDA.")]
+    MissingBump,
 }
