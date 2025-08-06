@@ -1,3 +1,14 @@
+# Anchor build and deploy files
+.target/
+target/
+.DS_Store
+node_modules/
+.env
+*.log
+*.tsbuildinfo
+test-ledger/
+.anchor/
+payer.json
 .anchor
 .DS_Store
 target
